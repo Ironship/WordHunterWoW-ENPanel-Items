@@ -2,7 +2,7 @@
 
 Someone links an item in chat, you are playing in German, and you have no idea what the guides call it.
 
-This adds the English name, and where Blizzard publishes one the English description, to the item tooltip. **168,833 names** and **34,022 descriptions** on Retail; Classic has its own smaller set, and WoW: Forever has **21,973 names**, the items of its own included.
+This adds the English name, and where Blizzard publishes one the English description, to the item tooltip. **168,833 names** and **34,022 descriptions** on Retail; Classic has its own smaller set, and WoW: Forever has **22,613 names** and **8,336 descriptions**, the items of its own included.
 
 ## Install
 
@@ -45,4 +45,4 @@ WoW: Forever's names are made from the Classic set and Efficient Games' files:
 python Tools/build_forever_items.py --fetch
 ```
 
-Commit the generated `Data/Forever/NamesItem_000.lua`. The files are fetched at the revision named in the script; to take newer names, change it.
+Commit the generated `Data/Forever/NamesItem_000.lua` and `Data/Forever/DescItem_000.lua`. The files are fetched at the revision named in the script; to take newer data, change it.
